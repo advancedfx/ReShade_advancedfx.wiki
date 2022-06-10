@@ -11,7 +11,7 @@ Advantages:
 
 Problems:
 - HLAE depth buffer is itself not perfect, so e.g. smokes are problematic just like with HLAE itself
-- Currently MSAA still needs to be disabled in video options
+- Currently MSAA still needs to be disabled in CS:GO video options
 
 ## Requirements
 
@@ -45,6 +45,7 @@ Create a folder named `Addons` in the `reshade` folder and put the contents of R
 - Add ReShade32.dll from the `reshade` folder as second DLL to inject
 - Optional: set your mmcfg folder for CS:GO/HLAE to be used, by entering the path to the folder into the bottom box (environment variables) as follows: `USRLOCALCSGO=C:\path\to\your\mmcfg-folder`
 - Click launch
+- Disable MSAA in CS:GO video settings!
 
 #### ReShade settings
 - Open Reshade (HOME-key)
