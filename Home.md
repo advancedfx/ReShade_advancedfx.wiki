@@ -16,7 +16,7 @@ Problems:
 ## Requirements
 
 - HLAE 2.131.0 or newer: https://github.com/advancedfx/advancedfx/releases/latest
-- ReShade 5.0.2 with full-addon support: https://reshade.me/downloads/ReShade_Setup_5.0.2_Addon.exe
+- ReShade 5.3.0 or newer with full-addon support: https://reshade.me/ ( https://reshade.me/downloads/ReShade_Setup_5.3.0_Addon.exe )
 - ReShade shaders: https://github.com/crosire/reshade-shaders/archive/refs/heads/master.zip
 - ReShade_advancedfx addon for ReShade: https://github.com/advancedfx/ReShade_advancedfx/releases/latest
 - 7-Zip: https://www.7-zip.org/
@@ -29,7 +29,7 @@ This guide currently assumes you are already familiar with HLAE mirv_streams and
 
 #### Extraction
 
-Extract ReShade_Setup_5.0.2_Addon.exe from within 7-Zip using the extract button in the 7-Zip toolbar.  
+Extract ReShade_Setup_5.3.0_Addon.exe from within 7-Zip using the extract button in the 7-Zip toolbar.  
 Rename the extracted folder to `reshade` and put it on your Desktop.
 
 Extract reshade-shaders-master.zip, enter the extracted folder and move it's files and folders inside into the `reshade` folder on your Desktop.
