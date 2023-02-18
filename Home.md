@@ -36,6 +36,13 @@ Extract reshade-shaders-master.zip, enter the extracted folder and move it's fil
 
 Create a folder named `Addons` in the `reshade` folder and put the contents of ReShade_advancedfx.zip inside.
 
+#### ReShade.ini in csgo.exe folder [important]
+
+For ReShade 5.x to work there must be a ReShade.ini file (not ReShade.ini.txt!) in the csgo.exe folder (next to csgo.exe) for it to work, otherwise you will get AfxHook Error 13.
+
+An empty file will do, if you have problems, you can use this one and extract it from the zip: [ReShade-ini.zip](https://github.com/advancedfx/ReShade_advancedfx/files/10773927/ReShade-ini.zip)
+
+
 #### HLAE settings
 
 - Open HLAE's Custom Loader.
