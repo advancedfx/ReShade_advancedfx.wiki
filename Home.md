@@ -4,6 +4,8 @@ Welcome to the ReShade_advancedfx wiki!
 
 ReShade_advancedfx is an addon for ReShade to connect HLAE baseFx mirv_streams to ReShade.
 
+Please note that mirv_streams and thus this addon **only works with CS:GO!**
+
 Advantages:
 - better depth buffer and detection, based on the HLAE mirv_streams one
 - effects are applied before the HUD would be drawn
