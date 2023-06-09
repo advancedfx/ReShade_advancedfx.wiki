@@ -17,11 +17,9 @@ Problems:
 
 ## Requirements
 
-- HLAE 2.131.0 or newer: https://github.com/advancedfx/advancedfx/releases/latest
-- ReShade 5.3.0 or newer with full-addon support: https://reshade.me/ ( https://reshade.me/downloads/ReShade_Setup_5.3.0_Addon.exe )
-- ReShade shaders: https://github.com/crosire/reshade-shaders/archive/refs/heads/master.zip
+- HLAE 2.145.7 or newer: https://github.com/advancedfx/advancedfx/releases/latest
+- ReShade 5.8.0 or newer with full-addon support: https://reshade.me/ ( https://reshade.me/downloads/ReShade_Setup_5.8.0_Addon.exe )
 - ReShade_advancedfx addon for ReShade: https://github.com/advancedfx/ReShade_advancedfx/releases/latest
-- 7-Zip: https://www.7-zip.org/
 
 This guide currently assumes you are already familiar with HLAE mirv_streams and ReShade with HLAE a bit.
 
@@ -29,21 +27,21 @@ This guide currently assumes you are already familiar with HLAE mirv_streams and
 
 ### Initial installation and setup
 
-#### Extraction
+#### Extraction / Installation
 
-Extract ReShade_Setup_5.3.0_Addon.exe from within 7-Zip using the extract button in the 7-Zip toolbar.  
-Rename the extracted folder to `reshade` and put it on your Desktop.
+Create a folder `reshade` on your Desktop and move ReShade_Setup_5.8.0_Addon.exe inside and also put the contents of ReShade_advancedfx.zip inside.
 
-Extract reshade-shaders-master.zip, enter the extracted folder and move it's files and folders inside into the `reshade` folder on your Desktop.
-
-Create a folder named `Addons` in the `reshade` folder and put the contents of ReShade_advancedfx.zip inside.
-
-#### ReShade.ini in csgo.exe folder [important]
-
-For ReShade 5.x to work there must be a ReShade.ini file (not ReShade.ini.txt!) in the csgo.exe folder (next to csgo.exe) for it to work, otherwise you will get AfxHook Error 13.
-
-An empty file will do, if you have problems, you can use this one and extract it from the zip: [ReShade-ini.zip](https://github.com/advancedfx/ReShade_advancedfx/files/10773927/ReShade-ini.zip)
-
+Start the ReShade_Setup_5.8.0_Addon.exe in the `reshade` folder by double-clicking:
+- Confirm the first pop-up with OK.
+- Use the browser button to select the ReShade_Setup_5.8.0_Addon.exe in the `reshade` folder and then click Next
+![image](https://github.com/advancedfx/ReShade_advancedfx/assets/3610128/bf2590b1-c512-4ab8-97ff-370102da5178)
+- Select DirectX 9 and then click Next:  
+![image](https://github.com/advancedfx/ReShade_advancedfx/assets/3610128/40f6e6d1-5a9a-426c-bae8-c9ab32a59090)
+- Skip the Preset Selection by clicking Skip:  
+![image](https://github.com/advancedfx/ReShade_advancedfx/assets/3610128/cd97f124-31b0-4491-803c-227a21fb82f2)
+- Select the Shader packs you want (we used the default + Legacy at the bottom) and click Next 
+- Confirm the Selection of the Shaders with Next
+- Click Finish.
 
 #### HLAE settings
 
@@ -51,20 +49,18 @@ An empty file will do, if you have problems, you can use this one and extract it
 - Set path to your csgo.exe as usual.
 - You can use e.g. these command line options `-steam -insecure +sv_lan 1 -window -console -novid`
 - Add AfxHookSource.dll of HLAE into the DLLs to inject as first DLL.
-- Add ReShade32.dll from the `reshade` folder as second DLL to inject
+- Add d3d9.dll from the `reshade` folder as second DLL to inject
 - Optional: set your mmcfg folder for CS:GO/HLAE to be used, by entering the path to the folder into the bottom box (environment variables) as follows: `USRLOCALCSGO=C:\path\to\your\mmcfg-folder`
 - Click launch
-- Disable MSAA in CS:GO video settings!
+- **Disable MSAA in CS:GO video settings!**
 
 #### ReShade settings
 - Open Reshade (HOME-key)
 - Navigate to Add-ons tab
-- Set the `Addons` folder in your `reshade` in Add-on search path box
 - Disable `Generic Depth` default addon!
-- Navigate to Setting tab
-- Set the full path to the `Shaders` folder in your `reshade` folder under Effect search path
-- Set the full path to the `Textures` folder in your `reshade` folder under Texture search path
+- Make sure ReShade_advancedfx addon is enabled.
 - Navigate to Home tab
+- Click "Skip Tutorial" button if present
 - Click "Edit global preprocessor definitions" button
 - Add the following entries there (name on left box, value on right box):
  - RESHADE_DEPTH_INPUT_IS_REVERSED 0
