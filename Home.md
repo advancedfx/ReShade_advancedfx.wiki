@@ -2,26 +2,29 @@ Welcome to the ReShade_advancedfx wiki!
 
 ## About
 
-ReShade_advancedfx is an addon for ReShade to connect HLAE baseFx mirv_streams to ReShade.
+ReShade_advancedfx is an addon for ReShade to connect HLAE to ReShade (**CS2 and CS:GO only**).
 
-Please note that mirv_streams and thus this addon **only works with CS:GO!**
-
-Advantages:
-- better depth buffer and detection, based on the HLAE mirv_streams one
+### Advantages:
+- better depth buffer and detection
 - effects are applied before the HUD would be drawn
+#### CS:GO Advantages:
 - allows to limit ReShade to a specific stream and recording that stream as usual with mirv_streams
 
-Problems:
-- HLAE depth buffer is itself not perfect, so e.g. smokes are problematic just like with HLAE itself
-- Currently MSAA still needs to be disabled in CS:GO video options
+### Known Problems:
+- MSAA must be disabled in video settings
+#### Known Problems CS:GO:
+- Depth buffer is itself not perfect, so e.g. smokes are problematic
+#### Known Problems CS2:
+- Does not apply to some particles such as blood
+- When changing some video settings ReShade might deactivate, switching from e.g. MSAA 2x to no MSAA will revive it usually
 
 ## Requirements
 
-- HLAE 2.145.7 or newer: https://github.com/advancedfx/advancedfx/releases/latest
-- ReShade 5.8.0 or newer with full-addon support: https://reshade.me/ ( https://reshade.me/downloads/ReShade_Setup_5.8.0_Addon.exe )
-- ReShade_advancedfx addon for ReShade: https://github.com/advancedfx/ReShade_advancedfx/releases/latest
+- HLAE 2.165.0 or newer: https://github.com/advancedfx/advancedfx/releases/latest
+- ReShade 6.1.1 or newer with full-addon support: https://reshade.me/ ( https://reshade.me/downloads/ReShade_Setup_6.1.1_Addon.exe )
+- ReShade_advancedfx 1.2.0 or newer addon for ReShade: https://github.com/advancedfx/ReShade_advancedfx/releases/latest
 
-This guide currently assumes you are already familiar with HLAE mirv_streams and ReShade with HLAE a bit.
+This guide currently assumes you are already familiar with HLAE and ReShade a bit.
 
 ## Usage
 
@@ -29,30 +32,56 @@ This guide currently assumes you are already familiar with HLAE mirv_streams and
 
 #### Extraction / Installation
 
-Create a folder `reshade` on your Desktop and move ReShade_Setup_5.8.0_Addon.exe inside and also put the contents of ReShade_advancedfx.zip inside.
+Create a folder `reshade` on your Desktop and move ReShade_Setup_6.6.1_Addon.exe inside, and also put the contents of inside.
 
-Start the ReShade_Setup_5.8.0_Addon.exe in the `reshade` folder by double-clicking:
+##### CS2 only:
+- Extract ReShade_advancedfx.addon from *x64* folder in ReShade_advancedfx.zip into `reshade` folder on your Desktop
+- Copy the injector.exe from the **x64 sub-folder** of the HLAE installation into the ReShade folder.
+
+##### CS:GO only:
+- Extract ReShade_advancedfx.addon from *x86* folder in ReShade_advancedfx.zip into `reshade` folder on your Desktop
+- Copy the injector.exe from the **main HLAE.exe folder** of the HLAE installation into the ReShade folder.
+
+Start the ReShade_Setup_6.6.1_Addon.exe in the `reshade` folder by double-clicking:
 - Confirm the first pop-up with OK.
-- Use the browser button to select the ReShade_Setup_5.8.0_Addon.exe in the `reshade` folder and then click Next
-![image](https://github.com/advancedfx/ReShade_advancedfx/assets/3610128/bf2590b1-c512-4ab8-97ff-370102da5178)
-- Select DirectX 9 and then click Next:  
-![image](https://github.com/advancedfx/ReShade_advancedfx/assets/3610128/40f6e6d1-5a9a-426c-bae8-c9ab32a59090)
-- Skip the Preset Selection by clicking Skip:  
-![image](https://github.com/advancedfx/ReShade_advancedfx/assets/3610128/cd97f124-31b0-4491-803c-227a21fb82f2)
-- Select the Shader packs you want (we used the default + Legacy at the bottom) and click Next 
+
+- Use the browser button to select the injector.exe in the `reshade` folder and then click Next
+
+##### CS2 only:
+- Select DirectX 11 and then click Next
+
+##### CS2 only:
+- Select DirectX 9 and then click Next
+
+- Select the Shader packs you want (we used the default + Legacy) and click Next 
 - Confirm the Selection of the Shaders with Next
+- Select no addons to install and click Next
 - Click Finish.
 
 #### HLAE settings
 
 - Open HLAE's Custom Loader.
+
+##### CS2 only:
+- Set path to your cs2.exe as usual.
+- You can use e.g. these command line options `-steam -insecure +sv_lan 1 -console -novid -sw -afxDisableSteamStorage -sw -w 1280 -h 720`
+- Add AfxHookSource2.dll of HLAE x64 sub-folder into the DLLs to inject as first DLL.
+- Add dxgi.dll from the `reshade` folder as second DLL to inject
+
+##### CSGO only:
 - Set path to your csgo.exe as usual.
 - You can use e.g. these command line options `-steam -insecure +sv_lan 1 -window -console -novid`
 - Add AfxHookSource.dll of HLAE into the DLLs to inject as first DLL.
 - Add d3d9.dll from the `reshade` folder as second DLL to inject
+
 - Optional: set your mmcfg folder for CS:GO/HLAE to be used, by entering the path to the folder into the bottom box (environment variables) as follows: `USRLOCALCSGO=C:\path\to\your\mmcfg-folder`
+
 - Click launch
-- **Disable MSAA in CS:GO video settings!**
+
+- **Disable MSAA in video settings!**
+
+##### CS2 only:
+- **Disable Fidelity FX Super Resolution in video settings!** (Set to Ultra Quality to disable.)
 
 #### ReShade settings
 - Open Reshade (HOME-key)
@@ -66,11 +95,17 @@ Start the ReShade_Setup_5.8.0_Addon.exe in the `reshade` folder by double-clicki
  - RESHADE_DEPTH_INPUT_IS_REVERSED 0
  - RESHADE_DEPTH_LINEARIZATION_FAR_PLANE 255
  - Click outside to close / save
-- Exit CS:GO!
+- Exit CS2 / CS:GO!
 
 ### Every-day usage
 - Launch CS:GO again form HLAE custom loader
 - Open a demo
+
+#### CS2 only:
+
+- ReShade is enabled by default when used as above, you can disable it with `mirv_reshade enabled 0` and enable it again with `mirv_reshade enabled 1`.
+
+#### CS:GO only:
 
 Enter this in console
 ```
