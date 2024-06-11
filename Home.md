@@ -7,17 +7,21 @@ ReShade_advancedfx is an addon for ReShade to connect HLAE to ReShade (**CS2 and
 ## Advantages
 - Better depth buffer and detection
 - Effects are applied before the HUD would be drawn
-#### CS:GO Advantages:
+---
+#### Advantages CS:GO only
 - Allows to limit ReShade to a specific stream and recording that stream as usual with `mirv_streams`
+---
 
 ## Known problems
 - MSAA must be disabled in video settings
-#### Known problems in CS:GO
+---
+#### Known problems CS:GO only
 - Depth buffer is itself not perfect, so e.g. smokes are problematic
-#### Known problems in CS2
+---
+#### Known problems CS2 only
 - Does not apply to some particles such as blood
 - When changing some video settings ReShade might deactivate, switching from e.g. MSAA 2x to no MSAA will revive it usually
-
+---
 # Requirements
 
 - HLAE 2.165.0 or newer: https://github.com/advancedfx/advancedfx/releases/latest
@@ -32,26 +36,29 @@ This guide currently assumes you are already familiar with HLAE and ReShade a bi
 
 #### Extraction / Installation
 
-Create a folder `reshade` on your desktop and move `ReShade_Setup_6.6.1_Addon.exe` inside.
+- Create a folder `reshade` on your desktop and move `ReShade_Setup_6.6.1_Addon.exe` inside.
 
-##### CS2 only:
+---
+##### Extraction / Installation CS2 only:
 - Extract `ReShade_advancedfx.addon` from *x64* folder in `ReShade_advancedfx.zip` into `reshade` folder on your desktop
 - Copy the `injector.exe` from the **x64 sub-folder** of the HLAE installation into the ReShade folder.
-
-##### CS:GO only:
+---
+##### Extraction / Installation CS:GO only:
 - Extract `ReShade_advancedfx.addon` from *x86* folder in `ReShade_advancedfx.zip` into `reshade` folder on your desktop
 - Copy the `injector.exe` from the **main HLAE.exe folder** of the HLAE installation into the ReShade folder.
-
+---
 Start the `ReShade_Setup_6.6.1_Addon.exe` in the `reshade` folder by double-clicking:
 - Confirm the first pop-up with OK.
 
 - Use the browser button to select the `injector.exe` in the `reshade` folder and then click `Next`
 
-##### CS2 only:
+---
+##### Extraction / Installation CS2 only:
 - Select `DirectX 11` and then click `Next`
-
-##### CS:GO only:
+---
+##### Extraction / Installation CS:GO only:
 - Select `DirectX 9` and then click `Next`
+---
 
 - Select the Shader packs you want (we used the default + Legacy) and click `Next` 
 - Confirm the Selection of the Shaders with `Next`
@@ -62,26 +69,32 @@ Start the `ReShade_Setup_6.6.1_Addon.exe` in the `reshade` folder by double-clic
 
 - Open HLAE's Custom Loader.
 
-##### CS2 only:
+---
+### HLAE settings CS2 only:
 - Set path to your `cs2.exe` as usual.
 - You can use e.g. these command line options `-steam -insecure +sv_lan 1 -console -novid -afxDisableSteamStorage -sw -w 1280 -h 720`
 - Add `AfxHookSource2.dll` of HLAE x64 sub-folder into the DLLs to inject as first DLL.
 - Add `dxgi.dll` from the `reshade` folder as second DLL to inject
-
-##### CSGO only:
+---
+### HLAE settings CSGO only:
 - Set path to your `csgo.exe` as usual.
 - You can use e.g. these command line options `-steam -insecure +sv_lan 1 -window -console -novid`
 - Add `AfxHookSource.dll` of HLAE into the DLLs to inject as first DLL.
 - Add `d3d9.dll` from the `reshade` folder as second DLL to inject
+---
 
 - Optional: set your mmcfg folder for CS:GO/HLAE to be used, by entering the path to the folder into the bottom box (environment variables) as follows: `USRLOCALCSGO=C:\path\to\your\mmcfg-folder`
 
 - Click `Launch`
 
+## Game Settings
+
 - **Disable MSAA in video settings!**
 
-##### CS2 only:
-- **Disable Fidelity FX Super Resolution in video settings!** (Set to Ultra Quality to disable.)
+---
+### Game Settings CS2 only:
+- **Disable Fidelity FX Super Resolution in video settings!** (Set to Highest Quality to disable.)
+---
 
 ## ReShade settings
 - Open Reshade (HOME-key)
@@ -100,12 +113,11 @@ Start the `ReShade_Setup_6.6.1_Addon.exe` in the `reshade` folder by double-clic
 - Launch CS:GO again from the HLAE custom loader
 - Open a demo
 
-#### CS2 only:
-
+---
+### Every-day usage CS2 only:
 - ReShade is enabled by default when used as above, you can disable it with `mirv_reshade enabled 0` and enable it again with `mirv_reshade enabled 1`.
-
-#### CS:GO only:
-
+---
+### Every-day usage CS:GO only:
 Enter this in console
 ```
 mirv_streams add baseFx myShade
@@ -114,6 +126,8 @@ mirv_streams preview myShade
 ```
 
 And start configuring the ReShade effects as you need for your `myShade` stream.
+
+---
 
 ## Donations
 
