@@ -42,7 +42,7 @@ Start the `ReShade_Setup_6.6.1_Addon.exe` in the `reshade` folder by double-clic
 - Select no addons to install and click `Next`
 - Click `Finish`
 
-## HLAE Settings
+### HLAE Settings
 
 - Open HLAE's Custom Loader.
 - Set path to your `cs2.exe` as usual.
@@ -52,12 +52,12 @@ Start the `ReShade_Setup_6.6.1_Addon.exe` in the `reshade` folder by double-clic
 - Optional: set your mmcfg folder for CS2/HLAE to be used, by entering the path to the folder into the bottom box (environment variables) as follows: `USRLOCALCSGO=C:\path\to\your\mmcfg-folder`
 - Click `Launch`
 
-## Game Settings
+### Game Settings
 
 - **Disable MSAA in video settings!**
 - **Disable Fidelity FX Super Resolution in video settings!** (Set to Highest Quality to disable.)
 
-## ReShade Settings
+### ReShade Settings
 - Open Reshade (HOME-key)
 - Navigate to `Add-ons` tab
 - Disable `Generic Depth` default addon!
@@ -70,7 +70,7 @@ Start the `ReShade_Setup_6.6.1_Addon.exe` in the `reshade` folder by double-clic
   * `RESHADE_DEPTH_LINEARIZATION_FAR_PLANE 255`
   * Click outside to close and save
 
-## Every-Day Usage
+### Every-Day Usage
 - Launch CS2 again from the HLAE custom loader
 - Play a demo
 - ReShade is enabled by default when used as above, you can disable it with `mirv_reshade enabled 0` and enable it again with `mirv_reshade enabled 1`.
@@ -113,7 +113,7 @@ Start the `ReShade_Setup_6.6.1_Addon.exe` in the `reshade` folder by double-clic
 - Select no addons to install and click `Next`
 - Click `Finish`
 
-## HLAE Settings
+### HLAE Settings
 
 - Open HLAE's Custom Loader.
 - Set path to your `csgo.exe` as usual.
@@ -123,11 +123,11 @@ Start the `ReShade_Setup_6.6.1_Addon.exe` in the `reshade` folder by double-clic
 - Optional: set your mmcfg folder for CS:GO/HLAE to be used, by entering the path to the folder into the bottom box (environment variables) as follows: `USRLOCALCSGO=C:\path\to\your\mmcfg-folder`
 - Click `Launch`
 
-## Game Settings
+### Game Settings
 
 - **Disable MSAA in video settings!**
 
-## ReShade Settings
+### ReShade Settings
 - Open Reshade (HOME-key)
 - Navigate to `Add-ons` tab
 - Disable `Generic Depth` default addon!
@@ -140,7 +140,7 @@ Start the `ReShade_Setup_6.6.1_Addon.exe` in the `reshade` folder by double-clic
   * `RESHADE_DEPTH_LINEARIZATION_FAR_PLANE 255`
   * Click outside to close and save
 
-## Every-Day Usage
+### Every-Day Usage
 Enter this in console
 ```
 mirv_streams add baseFx myShade
