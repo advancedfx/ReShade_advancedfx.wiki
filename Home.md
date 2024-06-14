@@ -150,6 +150,6 @@ mirv_streams preview myShade
 
 And start configuring the ReShade effects as you need for your `myShade` stream.
 
-## Donations
+# Donations
 
 If you want to donate, donate to the original ReShade author, for more information see https://reshade.me/
