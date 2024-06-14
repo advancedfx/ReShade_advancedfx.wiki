@@ -140,7 +140,7 @@ Start the `ReShade_Setup_6.6.1_Addon.exe` in the `reshade` folder by double-clic
   * `RESHADE_DEPTH_LINEARIZATION_FAR_PLANE 255`
   * Click outside to close and save
 
-### Every-Day Usage
+## Every-Day Usage
 Enter this in console
 ```
 mirv_streams add baseFx myShade
