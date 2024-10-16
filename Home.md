@@ -17,9 +17,9 @@ ReShade_advancedfx is an addon for ReShade to connect HLAE to ReShade (**CS2 and
 
 ## Requirements
 
-- HLAE 2.165.0 or newer: https://github.com/advancedfx/advancedfx/releases/latest
-- ReShade 6.1.1 or newer with full-addon support: https://reshade.me/ ( https://reshade.me/downloads/ReShade_Setup_6.1.1_Addon.exe )
-- ReShade_advancedfx 1.2.0 or newer addon for ReShade: https://github.com/advancedfx/ReShade_advancedfx/releases/latest
+- HLAE 2.174.0 or newer: https://github.com/advancedfx/advancedfx/releases/latest
+- ReShade 6.3.1 or newer with full-addon support: https://reshade.me/ ( https://reshade.me/downloads/ReShade_Setup_6.3.1_Addon.exe )
+- ReShade_advancedfx 1.3.0 or newer addon for ReShade: https://github.com/advancedfx/ReShade_advancedfx/releases/latest
 
 This guide currently assumes you are already familiar with HLAE and ReShade a bit.
 
@@ -29,11 +29,11 @@ This guide currently assumes you are already familiar with HLAE and ReShade a bi
 
 #### Extraction / Installation
 
-- Create a folder `reshade` on your desktop and move `ReShade_Setup_6.6.1_Addon.exe` inside.
+- Create a folder `reshade` on your desktop and move `ReShade_Setup_6.3.1_Addon.exe` inside.
 - Extract `ReShade_advancedfx.addon` from *x64* folder in `ReShade_advancedfx.zip` into `reshade` folder on your desktop
 - Copy the `injector.exe` from the **x64 sub-folder** of the HLAE installation into the ReShade folder.
 
-Start the `ReShade_Setup_6.6.1_Addon.exe` in the `reshade` folder by double-clicking:
+Start the `ReShade_Setup_6.3.1_Addon.exe` in the `reshade` folder by double-clicking:
 - Confirm the first pop-up with OK.
 - Use the browser button to select the `injector.exe` in the `reshade` folder and then click `Next`
 - Select `DirectX 11` and then click `Next`
@@ -89,7 +89,7 @@ Start the `ReShade_Setup_6.6.1_Addon.exe` in the `reshade` folder by double-clic
 ## Requirements
 
 - HLAE 2.165.0 or newer: https://github.com/advancedfx/advancedfx/releases/latest
-- ReShade 6.1.1 or newer with full-addon support: https://reshade.me/ ( https://reshade.me/downloads/ReShade_Setup_6.1.1_Addon.exe )
+- ReShade 6.3.1 or newer with full-addon support: https://reshade.me/ ( https://reshade.me/downloads/ReShade_Setup_6.3.1_Addon.exe )
 - ReShade_advancedfx 1.2.0 or newer addon for ReShade: https://github.com/advancedfx/ReShade_advancedfx/releases/latest
 
 This guide currently assumes you are already familiar with HLAE and ReShade a bit.
@@ -100,11 +100,11 @@ This guide currently assumes you are already familiar with HLAE and ReShade a bi
 
 #### Extraction / Installation
 
-- Create a folder `reshade` on your desktop and move `ReShade_Setup_6.6.1_Addon.exe` inside.
+- Create a folder `reshade` on your desktop and move `ReShade_Setup_6.3.1_Addon.exe` inside.
 - Extract `ReShade_advancedfx.addon` from *x86* folder in `ReShade_advancedfx.zip` into `reshade` folder on your desktop
 - Copy the `injector.exe` from the **main HLAE.exe folder** of the HLAE installation into the ReShade folder.
 
-Start the `ReShade_Setup_6.6.1_Addon.exe` in the `reshade` folder by double-clicking:
+Start the `ReShade_Setup_6.3.1_Addon.exe` in the `reshade` folder by double-clicking:
 - Confirm the first pop-up with OK.
 - Use the browser button to select the `injector.exe` in the `reshade` folder and then click `Next`
 - Select `DirectX 9` and then click `Next`
