@@ -12,8 +12,8 @@ ReShade_advancedfx is an addon for ReShade to connect HLAE to ReShade (**CS2 and
 
 ## Known problems
 - MSAA must be disabled in video settings
-- Does not apply to some particles such as blood
 - When changing some video settings ReShade might deactivate, switching from e.g. MSAA 2x to no MSAA will revive it usually
+- The skybox will disappear from depth stencil if smoke is in view. After Oct 2 "Armory" patch, smokes will disappear from depthStencil if too far with default cvars. Use `mirv_cvar_unhide_all; smoke_volume_lod_ratio_change 0` to have them in depth stencil from afar.
 
 ## Requirements
 
