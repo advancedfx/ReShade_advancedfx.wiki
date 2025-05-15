@@ -11,15 +11,13 @@ ReShade_advancedfx is an addon for ReShade to connect HLAE to ReShade (**CS2 and
 - Effects are applied before the HUD would be drawn
 
 ## Known problems
-- MSAA must be disabled in video settings
-- When changing some video settings ReShade might deactivate, switching from e.g. MSAA 2x to no MSAA will revive it usually
-- The skybox will disappear from depth stencil if smoke is in view. After Oct 2 "Armory" patch, smokes will disappear from depthStencil if too far with default cvars. Use `mirv_cvar_unhide_all; smoke_volume_lod_ratio_change 0` to have them in depth stencil from afar.
+- When changing some video settings ReShade might temporarily deactivate.
 
 ## Requirements
 
-- HLAE 2.174.0 or newer: https://github.com/advancedfx/advancedfx/releases/latest
-- ReShade 6.3.1 or newer with full-addon support: https://reshade.me/ ( https://reshade.me/downloads/ReShade_Setup_6.3.1_Addon.exe )
-- ReShade_advancedfx 1.3.0 or newer addon for ReShade: https://github.com/advancedfx/ReShade_advancedfx/releases/latest
+- HLAE 2.182.0 or newer: https://github.com/advancedfx/advancedfx/releases/latest
+- ReShade 6.4.1 or newer with full-addon support: https://reshade.me/ ( https://reshade.me/downloads/ReShade_Setup_6.3.1_Addon.exe )
+- ReShade_advancedfx 1.4.1 or newer addon for ReShade: https://github.com/advancedfx/ReShade_advancedfx/releases/latest
 
 This guide currently assumes you are already familiar with HLAE and ReShade a bit.
 
