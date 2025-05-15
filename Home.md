@@ -16,7 +16,7 @@ ReShade_advancedfx is an addon for ReShade to connect HLAE to ReShade (**CS2 and
 ## Requirements
 
 - HLAE 2.182.0 or newer: https://github.com/advancedfx/advancedfx/releases/latest
-- ReShade 6.4.1 or newer with full-addon support: https://reshade.me/ ( https://reshade.me/downloads/ReShade_Setup_6.3.1_Addon.exe )
+- ReShade 6.4.1 or newer with full-addon support: https://reshade.me/ ( https://reshade.me/downloads/ReShade_Setup_6.4.1_Addon.exe )
 - ReShade_advancedfx 1.4.1 or newer addon for ReShade: https://github.com/advancedfx/ReShade_advancedfx/releases/latest
 
 This guide currently assumes you are already familiar with HLAE and ReShade a bit.
