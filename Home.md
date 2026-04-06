@@ -50,7 +50,7 @@ Start the `ReShade_Setup_6.3.1_Addon.exe` in the `reshade` folder by double-clic
 - Optional: set your mmcfg folder for CS2/HLAE to be used, by entering the path to the folder into the bottom box (environment variables) as follows: `USRLOCALCSGO=C:\path\to\your\mmcfg-folder`
 - Click `OK` to launch the game
 
-#### Potential solutions if you get an error after trying to launch:
+#### Potential solutions if you get an error after trying to launch
 * _A `ReShade.ini` file may be required in the game .exe folder (create an empty one if it doesn't exist)_
 * _[You may have copied the wrong `injector.exe` file](#initial-installation-and-setup)_
 * _HLAE may not have access to `C:\Users\<username>` if ReShade is located in a sub-folder there_
@@ -127,7 +127,7 @@ Start the `ReShade_Setup_6.3.1_Addon.exe` in the `reshade` folder by double-clic
 - Optional: set your mmcfg folder for CS:GO/HLAE to be used, by entering the path to the folder into the bottom box (environment variables) as follows: `USRLOCALCSGO=C:\path\to\your\mmcfg-folder`
 - Click `OK` to launch the game
 
-#### Potential solutions if you get an error after trying to launch:
+#### Potential solutions if you get an error after trying to launch
 * _A `ReShade.ini` file may be required in the game .exe folder (create an empty one if it doesn't exist)_
 * _[You may have copied the wrong `injector.exe` file](#initial-installation-and-setup-1)_
 * _HLAE may not have access to `C:\Users\<username>` if ReShade is located in a sub-folder there_
