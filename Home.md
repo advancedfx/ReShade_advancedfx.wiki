@@ -48,7 +48,7 @@ Start the `ReShade_Setup_6.3.1_Addon.exe` in the `reshade` folder by double-clic
 - Add `AfxHookSource2.dll` of HLAE x64 sub-folder into the DLLs to inject as first DLL.
 - Add `dxgi.dll` from the `reshade` folder as second DLL to inject
 - Optional: set your mmcfg folder for CS2/HLAE to be used, by entering the path to the folder into the bottom box (environment variables) as follows: `USRLOCALCSGO=C:\path\to\your\mmcfg-folder`
-- Click `Launch`
+- Click `OK` to launch the game
 
 #### Potential solutions if you get an error after trying to launch:
 * _A `ReShade.ini` file may be required in the game .exe folder (create an empty one if it doesn't exist)_
@@ -125,7 +125,7 @@ Start the `ReShade_Setup_6.3.1_Addon.exe` in the `reshade` folder by double-clic
 - Add `AfxHookSource.dll` of HLAE into the DLLs to inject as first DLL.
 - Add `d3d9.dll` from the `reshade` folder as second DLL to inject
 - Optional: set your mmcfg folder for CS:GO/HLAE to be used, by entering the path to the folder into the bottom box (environment variables) as follows: `USRLOCALCSGO=C:\path\to\your\mmcfg-folder`
-- Click `Launch`
+- Click `OK` to launch the game
 
 #### Potential solutions if you get an error after trying to launch:
 * _A `ReShade.ini` file may be required in the game .exe folder (create an empty one if it doesn't exist)_
